@@ -31,7 +31,7 @@ You can turn off location or step access at any time in your phone's settings. T
 ## 3. Where Your Data Lives
 
 - **On your device:** Breathing sessions, run data (including GPS and step data), settings, and your last-used shoe are stored only on your phone. Run location and step data are not uploaded to our servers or to any third party.
-- **In the cloud:** Only your account email address and profile are held in Google Firebase, encrypted in transit and at rest.
+- **In the cloud:** Only your account email address, the user ID Firebase assigns to your account, and your sign-in credentials are held in Google Firebase, encrypted in transit and at rest.
 - **Local storage:** Stored on your device and protected by your device's operating system encryption.
 
 ## 4. Analytics and Advertising
