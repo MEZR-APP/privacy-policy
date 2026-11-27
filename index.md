@@ -65,7 +65,7 @@ We may update this policy. Continued use of the App constitutes acceptance of ch
 
 ## 10. Contact Us
 
-Questions about this privacy policy? Email: ashokkumar@hustlersandseekers.co
+Questions about this privacy policy? Email: privacy@mezr.com
 
 ---
 
